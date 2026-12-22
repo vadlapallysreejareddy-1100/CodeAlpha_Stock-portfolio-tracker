@@ -1,6 +1,6 @@
  Task 2 – Stock Portfolio Tracker
 
-## Description
+##  Project Description
 Stock Portfolio Tracker is a Python-based project that helps users to manage their stock investments. It allows users to add stock details, enter the quantity of stocks, check stock availability, and calculate the total investment value.
 
 ## Objective
