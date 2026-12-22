@@ -34,7 +34,7 @@ The main objective of this project is to develop a simple application to track a
 5. Enter the required stock details.
 6. View the portfolio results.
 # Output
-If the entered quantity is in the available stock quantity ,the purchase is accepted and the portfolio details are displayed .Otherwise , the program displays a message saying stock is not available
+The program takes stock details and quantity from the user. It checks stock availability and displays the total investment amount. If the stock is available, it shows the stock details. Otherwise, it displays "Stock is not available".
 ## What I learned
 The project helps me to understand  the Python programming concepts and learn how to manage stock portfolio information through a simple application.
 
