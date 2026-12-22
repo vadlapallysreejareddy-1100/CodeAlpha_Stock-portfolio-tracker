@@ -34,8 +34,7 @@ The main objective of this project is to develop a simple application to track a
 5. Enter the required stock details.
 6. View the portfolio results.
 
-## Conclusion
-This project helps beginners understand Python programming concepts and learn how to manage stock portfolio information through a simple application.
+## What I learned
+The project helps me to understand  the Python programming concepts and learn how to manage stock portfolio information through a simple application.
 
-## Task
-Task 2 – Stock Portfolio Tracker
+
