@@ -33,6 +33,9 @@ The main objective of this project is to develop a simple application to track a
 4. Run the program.
 5. Enter the required stock details.
 6. View the portfolio results.
+
+##Calculation
+-Total investment=Price per share*Quantity
 # Output
 The program takes stock details and quantity from the user. It checks stock availability and displays the total investment amount. If the stock is available, it shows the stock details. Otherwise, it displays "Stock is not available".
 ## What I learned
